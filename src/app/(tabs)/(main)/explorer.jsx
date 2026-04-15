@@ -1,8 +1,8 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Image, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
-import { filmes } from "../../../lib/filmes";
 import { BuscaIcon } from '../../../../assets/components/BuscaIcon';
+import { filmes } from "../../../lib/filmes";
 
 export default function Explorer() {
   const categorias = ["Todos", "Iniciante", "Intermediário", "Avançado", "Design", "Programação"]

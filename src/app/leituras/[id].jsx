@@ -97,9 +97,9 @@ const styles = StyleSheet.create({
 
     h1: { color: "#000", fontSize: 24, fontWeight: "500" },
 
-    h2: { color: "#000", fontSize: 18, fontWeight: "500" },
+    h2: { color: "#000", fontSize: 18, fontWeight: "500", marginBottom: 5 },
 
-    texto: { color: "#000", fontSize: 12 },
+    texto: { color: "#000", fontSize: 15 },
 
     linha: { flexDirection: "row", gap: 4, alignItems: "center" },
 
@@ -110,12 +110,12 @@ const styles = StyleSheet.create({
     badge: {
         backgroundColor: "#006BB3",
         color: "white",
-        paddingHorizontal: 12,
-        paddingVertical: 2,
+        paddingHorizontal: 15,
+        paddingVertical: 4,
         borderRadius: 12,
         borderWidth: 1,
         borderColor: "#ffffff3c",
-        fontSize: 12
+        fontSize: 14
     },
 
     cardSinopse: {

@@ -21,7 +21,6 @@ export default function Filmes() {
     }, []);
 
 
-
     return (
         <ScrollView style={{ backgroundColor: "#FFF" }}>
 
@@ -32,18 +31,13 @@ export default function Filmes() {
                 onChangeState={onStateChange}
             />
 
-
-
-
             <View style={styles.content}>
                 <Text style={styles.h1}>{filme.titulo}</Text>
 
 
+                <View style={styles.cardSinopse}>
+                    <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
 
-                <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-
-
-                    <View style={styles.coluna}>
 
                         <View style={styles.linha}>
                             {filme.genero.map((genero) => (
@@ -52,19 +46,18 @@ export default function Filmes() {
                                 </Text>
                             ))}
                         </View>
+
+                    </View>
+
+                    <View>
+                        <Text style={styles.texto}>{filme.significado}</Text>
                     </View>
                 </View>
-
-                <View style={styles.cardSinopse}>
-                    <Text style={styles.texto}>{filme.significado}</Text>
-                </View>
-
 
                 <View style={styles.coluna}>
                     <Text style={styles.h2}>Créditos</Text>
                     <Text style={styles.texto}>{filme.credito}</Text>
                 </View>
-
 
             </View>
         </ScrollView>
@@ -78,7 +71,7 @@ const styles = StyleSheet.create({
 
     h2: { color: "#000", fontSize: 18, fontWeight: "500" },
 
-    texto: { color: "#000", fontSize: 12 },
+    texto: { color: "#000", fontSize: 15 },
 
     linha: { flexDirection: "row", gap: 4, alignItems: "center" },
 
@@ -89,12 +82,13 @@ const styles = StyleSheet.create({
     badge: {
         backgroundColor: "#7D2B88",
         color: "white",
-        paddingHorizontal: 12,
-        paddingVertical: 2,
-        borderRadius: 12,
+        paddingHorizontal: 15,
+        paddingVertical: 3,
+        borderRadius: 10,
         borderWidth: 1,
         borderColor: "#ffffff3c",
-        fontSize: 12
+        fontSize: 16,
+        marginBottom: 12
     },
 
     cardSinopse: {
@@ -102,6 +96,7 @@ const styles = StyleSheet.create({
         marginTop: 12,
         padding: 16,
         borderRadius: 18,
+        marginBottom: 5,
     },
 
     coluna: {

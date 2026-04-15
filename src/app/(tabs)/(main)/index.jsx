@@ -10,7 +10,7 @@ import { IconConectese } from "../../../../assets/components/IconConetese";
 
 
 export default function App() {
-    const banner = 'https://i.ibb.co/spGxQw44/Apps-programa-o-20260410-111612-0000.jpg';
+    const banner = 'https://iili.io/Becm5FV.png';
     const destacado = filmes[0];
     const videos = filmes
         .filter((filme) => filme.tipo === "video");
