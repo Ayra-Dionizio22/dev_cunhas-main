@@ -58,7 +58,7 @@ function TabsDrawerContent(props) {
         />
 
         <View style={style.temaContainer}>
-          <PerfilIcon style={{ color: "#6C63FF", marginTop: 10 }} />
+          <PerfilIcon style={{ color: "#6C63FF", marginTop: 7, padding: 17 }} />
           <TouchableOpacity style={style.button} onPress={escolherImagem}>
             <Text style={style.texto}>Editar foto</Text>
           </TouchableOpacity>
@@ -114,24 +114,23 @@ const style = StyleSheet.create({
     width: 80,
     height: 80,
     borderRadius: 50,
-    marginBottom: 40
+    marginBottom: 30
   },
 
   button: {
     flexDirection: "row",
     alignItems: "center",
-    gap: 8,
-    borderRadius: 15,
+    borderRadius: 20,
     borderWidth: 1,
     borderColor: "#6C63FF",
-    paddingHorizontal: 100,
-    paddingVertical: 10,
+    paddingHorizontal: 60,
+    paddingVertical: 7,
     marginBottom: 15,
   },
 
   temaContainer: {
     flexDirection: "row",
-    gap: 10,
+    gap: 5,
     marginBottom: 10,
   },
 
